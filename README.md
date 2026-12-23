@@ -73,3 +73,4 @@ This mod is currently in an **early alpha stage** intended for testing and feedb
 - Any voluntary support/donations are completely optional and grant **no perks, rewards, early access, or exclusive content**.
 - This project is **not affiliated with, endorsed by, or developed by IO Interactive or Square Enix**. *Hitman 2: Silent Assassin* and all related assets belong to their respective owners.
 - This is a **solo personal project** developed by **Delta Sasaki** with the support of AI (**Gemini 4 Neon**).
+- Free code signing provided by SignPath.io, certificate by SignPath Foundation.
